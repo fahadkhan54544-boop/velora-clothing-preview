@@ -23,7 +23,6 @@ header{position:sticky;top:0;z-index:50;background:rgba(7,6,4,.9);backdrop-filte
 .btn3d:hover{transform:translateY(-3px) rotateX(6deg);box-shadow:0 9px 0 #5e4308,0 22px 36px rgba(212,175,55,.42),inset 0 1px 0 #fff}.btn3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e4308,0 8px 18px rgba(0,0,0,.4)}
 .btn3d.dark{background:linear-gradient(180deg,#332a17,#171208);color:var(--gold2);border:1px solid var(--gold);box-shadow:0 6px 0 #000,0 14px 28px rgba(0,0,0,.5)}
 .btn3d.green{background:linear-gradient(180deg,#8ff0b3,#25d366 50%,#128c4a);box-shadow:0 6px 0 #075e2c,0 14px 28px rgba(37,211,102,.3);color:#04240f}
-/* Full-width editorial hero — original black & gold treatment */
 .hero{position:relative;min-height:calc(100svh - 112px);display:flex;align-items:flex-end;justify-content:flex-end;padding:76px max(24px,6vw) 92px;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.08) 0%,rgba(0,0,0,.34) 46%,rgba(0,0,0,.82) 82%),linear-gradient(0deg,rgba(7,6,4,.94) 0%,rgba(7,6,4,0) 46%),url('https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=2000&q=80') center 24%/cover no-repeat,url('https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=2000&q=80') center 24%/cover no-repeat #171208}
 .hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(246,226,122,.34);pointer-events:none}
 .herocontent{position:relative;z-index:2;max-width:660px;text-align:right;animation:rise 1s ease both}@keyframes rise{from{opacity:0;transform:translateY(36px)}}
@@ -67,7 +66,7 @@ footer{border-top:1px solid var(--line);padding:38px 20px 96px;text-align:center
 @media(max-width:760px){.links{display:none}.hero{min-height:calc(100svh - 104px);padding:54px 22px 86px;justify-content:flex-start;background-position:center,center,62% 18%,62% 18%}.herocontent{text-align:left}.lead{margin-left:0;font-size:16px}.herocta,.stats{justify-content:flex-start}.hero:after{inset:10px}.scrollcue{display:none}.herodots{right:22px;bottom:28px}.grid{grid-template-columns:repeat(2,1fr);gap:13px}.card .ph{height:215px}.body{padding:13px}.body h3{font-size:17px}.two,.sheet{grid-template-columns:1fr}.sheet img{min-height:330px;height:330px}.features{grid-template-columns:1fr}.collhead{display:block}.mobilebar{display:grid}.nav .btn3d{padding:11px 15px;font-size:13px}.logo{font-size:21px}}
 @media(max-width:430px){.desc{display:none}.price b{font-size:16px}.cardbtns .btn3d{font-size:12px;padding:10px 6px}.stats .stat{min-width:96px;padding:10px 12px}.stat b{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style></head><body>
+</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript></head><body>
 <div class="demo">✦ PREVIEW / DEMO — Sample brand, products &amp; prices for presentation only. Replace with the brand’s real photos, prices &amp; WhatsApp number before selling. ✦</div>
 <header><nav class="nav" aria-label="Main"><a class="logo" href="#top">MAISON <span>NOOR</span><small>PREVIEW CONCEPT</small></a><div class="links"><a href="#lehnga">Lehnga</a><a href="#saree">Saree</a><a href="#maxi">Maxi</a><a href="#party-wear">Party Wear</a><a href="#size-guide">Size Guide</a><a href="#contact">Contact</a></div><a class="btn3d" href="#shop">Shop Preview ↓</a></nav></header>
 <main id="top">
@@ -75,7 +74,7 @@ footer{border-top:1px solid var(--line);padding:38px 20px 96px;text-align:center
 <div class="marquee" aria-hidden="true"><div>LEHNGA ✦ SAREE ✦ MAXI ✦ PARTY WEAR ✦ BLACK &amp; GOLD ✦ LEHNGA ✦ SAREE ✦ MAXI ✦ PARTY WEAR ✦ BLACK &amp; GOLD ✦&nbsp;</div></div>
 <section class="wrap" id="shop"><div class="center reveal"><div class="eyebrow">The Collections</div><h2>Choose your <span class="gold">occasion</span></h2><p class="mut">Exactly five sample designs in each collection. Every price is a clearly labelled sample/demo price in PKR. Move your cursor over a card — or touch &amp; drag lightly — for the 3D tilt.</p></div>
 <div class="tabs" role="tablist" aria-label="Category filter"><button class="tab active" data-filter="all">All Collections</button><button class="tab" data-filter="Lehnga">Lehnga</button><button class="tab" data-filter="Saree">Saree</button><button class="tab" data-filter="Maxi">Maxi</button><button class="tab" data-filter="Party Wear">Party Wear</button></div>
-<label class="search">🔎 <input id="search" type="search" placeholder="Search sample designs… e.g. emerald, gold, chiffon" aria-label="Search products"></label>
+<label class="search">🔎 <input id="searchInput" type="search" placeholder="Search sample designs… e.g. emerald, gold, chiffon" aria-label="Search products"></label>
 <div id="collections"></div><p id="noresult" class="note center" style="display:none">No sample design matches that search. Try “gold”, “chiffon” or clear the search.</p></section>
 <section class="wrap" id="how"><div class="center reveal"><div class="eyebrow">Simple for customers</div><h2>How the real store <span class="gold">would work</span></h2></div><div class="features">
 <article class="feat reveal"><div class="ico">👗</div><h3>1. Browse &amp; quick-view</h3><p>Customers filter by collection, search, then open a quick-view for fabric notes, sizes and price.</p></article>
@@ -97,53 +96,200 @@ footer{border-top:1px solid var(--line);padding:38px 20px 96px;text-align:center
 <details><summary>Is cash on delivery available?</summary><p>The preview shows where COD information will appear. Availability, cities and charges must be confirmed by the brand.</p></details>
 <details><summary>Can the brand name and photos be changed?</summary><p>Yes — the brand name, logo, colours, photos, prices, policies and contact details are all replaceable.</p></details></div></section>
 <section class="wrap two" id="contact"><div class="reveal"><div class="eyebrow">Contact</div><h2>Talk to the <span class="gold">brand</span></h2><p class="mut">Demo contact details — replace before launch:</p><p>💬 WhatsApp: <b>Placeholder / demo</b><br>✉️ Email: <b>hello@example.com (demo)</b><br>📍 Location: <b>City, Pakistan (to confirm)</b><br>🕙 Hours: <b>To confirm</b></p><button class="btn3d green" onclick="demoWA('General enquiry')">💬 WhatsApp Order (Demo)</button></div>
-<form class="reveal" onsubmit="event.preventDefault();toast('Demo form only — connect WhatsApp or email before launch.')"><input required placeholder="Your name" aria-label="Your name"><input required placeholder="Phone / WhatsApp number" aria-label="Phone"><select aria-label="Collection"><option>Lehnga</option><option>Saree</option><option>Maxi</option><option>Party Wear</option><option>General question</option></select><textarea rows="4" placeholder="Which design and size are you interested in?"></textarea><button class="btn3d" type="submit">Send Enquiry (Demo)</button></form></section>
+<form class="reveal" onsubmit="event.preventDefault();showToast('Demo form only — connect WhatsApp or email before launch.')"><input required placeholder="Your name" aria-label="Your name"><input required placeholder="Phone / WhatsApp number" aria-label="Phone"><select aria-label="Collection"><option>Lehnga</option><option>Saree</option><option>Maxi</option><option>Party Wear</option><option>General question</option></select><textarea rows="4" placeholder="Which design and size are you interested in?"></textarea><button class="btn3d" type="submit">Send Enquiry (Demo)</button></form></section>
 </main>
 <footer><div class="logo">MAISON <span>NOOR</span></div><p>Premium clothing brand preview — sample products, sample PKR prices and placeholder contact details.<br>Prepared as a website preview by Velora Web Stores. Not a live store yet.</p><p><a href="#shop">Collections</a> · <a href="#size-guide">Size Guide</a> · <a href="#delivery">Delivery &amp; COD</a> · <a href="#faq">FAQ</a></p></footer>
 <nav class="mobilebar" aria-label="Mobile quick actions"><a href="#shop">👗 Shop</a><a href="#size-guide">📏 Sizes</a><a href="#contact" onclick="demoWA('General enquiry');return false">💬 WhatsApp Demo</a></nav>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Product quick view"><div class="sheet"><button class="close" onclick="closeModal()" aria-label="Close">✕</button><img id="mimg" alt=""><div class="sheetbody"><div class="eyebrow" id="mcat"></div><h2 id="mname" style="font-size:38px"></h2><p class="mut" id="mdesc"></p><div class="price"><b id="mprice"></b><span>Sample / demo price in PKR — not for sale yet</span></div><b>Select size</b><div class="pick" id="msizes"></div><p class="mut" id="mfabric"></p><button class="btn3d green" id="mwa" style="width:100%">💬 WhatsApp Order (Demo)</button><p class="mut" style="font-size:13px">Placeholder button: in the live store this opens WhatsApp to the brand’s real number with this design and size pre-filled. <a href="#size-guide" onclick="closeModal()" style="color:var(--gold2);font-weight:900">View size guide →</a></p></div></div></div>
-<div class="toast" id="toast"></div>
+<div class="modal" id="quickModal" role="dialog" aria-modal="true" aria-label="Product quick view"><div class="sheet"><button class="close" onclick="closeModal()" aria-label="Close">✕</button><img id="modalImg" alt=""><div class="sheetbody"><div class="eyebrow" id="modalCat"></div><h2 id="modalName" style="font-size:38px"></h2><p class="mut" id="modalDesc"></p><div class="price"><b id="modalPrice"></b><span>Sample / demo price in PKR — not for sale yet</span></div><b>Select size</b><div class="pick" id="modalSizes"></div><p class="mut" id="modalFabric"></p><button class="btn3d green" id="modalWA" style="width:100%">💬 WhatsApp Order (Demo)</button><p class="mut" style="font-size:13px">Placeholder button: in the live store this opens WhatsApp to the brand’s real number with this design and size pre-filled. <a href="#size-guide" onclick="closeModal()" style="color:var(--gold2);font-weight:900">View size guide →</a></p></div></div></div>
+<div class="toast" id="toastBox"></div>
 <script>
-const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=80`,FB=U('1496747611176-843222e1e57c');
-const DATA=[
-['Lehnga','The occasion skirt, reimagined in gold thread and jewel tones.',[
-['Noor-e-Zar Lehnga',24500,'1746372283841-dbb3838f9935','Gold-embroidered festive lehnga concept with a flowing dupatta.','Sample fabric: net & raw silk blend · embroidered dupatta'],
-['Gulnaar Bridal Lehnga',38500,'1759906760638-eeffcb471e53','Deep festive tones with intricate handwork-style detailing.','Sample fabric: velvet & net · heavily embellished look'],
-['Chandni Ivory Lehnga',27900,'1601432093209-8af1fd74b054','Soft ivory celebration lehnga with delicate shimmer.','Sample fabric: chiffon & organza · sequin detailing'],
-['Mehrbano Maroon Lehnga',26400,'1767955694884-d4bf352c23c2','Rich maroon lehnga concept for walima and festive evenings.','Sample fabric: raw silk · zari-style border'],
-['Sunehri Blush Lehnga',22900,'1794893552686-6dcb717f20df','Blush and gold lehnga with a light, graceful flare.','Sample fabric: net & satin lining · pearl-style accents']]],
-['Saree','Six yards of drape, drama and quiet luxury.',[
-['Zarnab Gold Saree',18900,'1727430228383-aa1fb59db8bf','Gold-bordered saree concept with an elegant fall.','Sample fabric: chiffon · woven gold border'],
-['Anaya Emerald Saree',17400,'1679006831648-7c9ea12e5807','Emerald drape with a refined festive sheen.','Sample fabric: silk-blend chiffon · embellished blouse concept'],
-['Roshni Rose Saree',15900,'1597983073493-88cd35cf93b0','Rose-toned saree for evening gatherings and dinners.','Sample fabric: georgette · sequin border'],
-['Dilara Festive Saree',19900,'1769275061202-cf3ef67d7279','Colourful festive saree concept with a joyful drape.','Sample fabric: chiffon · gold embroidery concept'],
-['Mahnoor Crimson Saree',21500,'1610030469983-98e550d6193c','Crimson saree concept with a luminous festive finish.','Sample fabric: organza & chiffon · pearl-style detailing']]],
-['Maxi','Floor-length ease for evenings that deserve a little theatre.',[
-['Aurelia Flowing Maxi',12400,'1515372039744-b8f02a3ae446','Flowing floor-length maxi with a soft, romantic drape.','Sample fabric: chiffon · lined bodice'],
-['Serena Teal Maxi',14900,'1609357605129-26f69add5d6e','Evening maxi concept with a graceful silhouette.','Sample fabric: satin-blend · floor length'],
-['Layla Chiffon Maxi',11800,'1572804013309-59a88b7e92f1','Light chiffon maxi made for movement and photos.','Sample fabric: chiffon · flared skirt'],
-['Noor Floral Maxi',13200,'1496747611176-843222e1e57c','Minimal ivory maxi — clean, calm and premium.','Sample fabric: crepe chiffon · elegant neckline'],
-['Zoya Blush Maxi',10900,'1581044777550-4cfa60707c03','Fresh daytime maxi concept with an easy fit.','Sample fabric: georgette · breathable lining']]],
-['Party Wear','Statement pieces for nights that run long.',[
-['Scarlet Muse Dress',16900,'1595777457583-95e059d581b8','Bold party dress concept with a confident silhouette.','Sample fabric: satin-blend · structured fit'],
-['Amethyst Glow Dress',18400,'1760893107461-baee57948240','Amethyst sparkle with a polished evening finish.'.','Sample fabric: sequin-look net · lined'],
-['Velvet Noir Dress',17900,'1623580674393-edf6eb7090f8','Black party-wear concept with luxe texture.','Sample fabric: velvet-look · tailored waist'],
-['Champagne Sequin Dress',15800,'1765870973443-705ef47bfec5','Champagne shimmer for dinners and celebrations.','Sample fabric: shimmer chiffon · draped bodice'],
-['Midnight Sequin Dress',19400,'1765229277457-dd2f9f259f17','Midnight party look with star-like sparkle.','Sample fabric: net & satin · embellished concept']]]];
-let selectedSize='M';
-const fmt=n=>'PKR '+n.toLocaleString('en-PK');
-function render(){document.getElementById('collections').innerHTML=DATA.map(([cat,tag,items])=>`<section class="collection" data-cat="${cat}" id="${cat.replace(' ','-').toLowerCase()}"><div class="collhead"><div><div class="eyebrow">Collection</div><h2>${cat}</h2><p>${tag}</p></div><div class="count">5 sample designs</div></div><div class="grid">${items.map((p,i)=>card(cat,p,i)).join('')}</div></section>`).join('');bindTilt()}
-function card(cat,p,i){const[name,price,img,desc]=p;return `<article class="card tilt" data-name="${(name+' '+cat+' '+desc).toLowerCase()}"><div class="glare"></div><div class="ph"><span class="badge">${cat} · Sample</span><img loading="lazy" src="${U(img)}" alt="${name} sample design" onerror="this.onerror=null;this.src='${FB}'"></div><div class="body"><h3>${name}</h3><p class="desc">${desc}</p><div class="price"><b>${fmt(price)}</b><span>Sample / demo price</span></div><div class="sizes" aria-label="Available sample sizes"><span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span></div><div class="cardbtns"><button class="btn3d dark" onclick="quickView('${cat}',${i})">👁 Quick View</button><button class="btn3d green" onclick="demoWA('${name}')">💬 WhatsApp Order (Demo)</button></div></div></article>`}
-function quickView(cat,i){const p=DATA.find(d=>d[0]===cat)[2][i];selectedSize='M';mimg.src=U(p[2]);mimg.onerror=()=>{mimg.onerror=null;mimg.src=FB};mimg.alt=p[0]+' sample design';mcat.textContent=cat+' · Sample design';mname.textContent=p[0];mdesc.textContent=p[3];mprice.textContent=fmt(p[1]);mfabric.textContent=p[4]+'. Colours, stitching and availability to be confirmed by the brand.';msizes.innerHTML=['S','M','L','XL'].map(s=>`<button class="${s==='M'?'sel':''}" onclick="pickSize(this,'${s}')">${s}</button>`).join('');mwa.onclick=()=>demoWA(p[0]+' · Size '+selectedSize);modal.classList.add('open');document.body.style.overflow='hidden'}
-function pickSize(el,s){selectedSize=s;document.querySelectorAll('#msizes button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel')}
-function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}
-modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-function demoWA(item){toast('💬 Demo only: “'+item+'” would open WhatsApp to the brand’s real number in the live store.')}
-let toastT;function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),4200)}
-function bindTilt(){document.querySelectorAll('.tilt').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;card.style.transform=`rotateY(${(x-.5)*16}deg) rotateX(${(.5-y)*14}deg) translateY(-6px) scale(1.02)`;card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%')});card.addEventListener('pointerleave',()=>card.style.transform='');card.addEventListener('pointerup',()=>setTimeout(()=>card.style.transform='',350))})}
-document.querySelectorAll('.tab').forEach(tab=>tab.onclick=()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');const f=tab.dataset.filter;document.querySelectorAll('.collection').forEach(s=>s.style.display=(f==='all'||s.dataset.cat===f)?'':'none');applySearch()});
-search.addEventListener('input',applySearch);
-function applySearch(){const q=search.value.trim().toLowerCase();let visible=0;document.querySelectorAll('.card').forEach(c=>{const show=!q||c.dataset.name.includes(q);c.style.display=show?'':'none';if(show&&c.closest('.collection').style.display!=='none')visible++});noresult.style.display=visible?'none':'block'}
-render();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(function () {
+  var FALLBACK = "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80";
+  function imgUrl(id) { return "https://images.unsplash.com/photo-" + id + "?auto=format&fit=crop&w=900&q=80"; }
+  function price(n) { return "PKR " + n.toLocaleString("en-PK"); }
+  var COLLECTIONS = [
+    { name: "Lehnga", tag: "The occasion skirt, reimagined in gold thread and jewel tones.", items: [
+      { name: "Noor-e-Zar Lehnga", price: 24500, img: "1746372283841-dbb3838f9935", desc: "Gold-embroidered festive lehnga concept with a flowing dupatta.", fabric: "Sample fabric: net and raw silk blend, embroidered dupatta" },
+      { name: "Gulnaar Bridal Lehnga", price: 38500, img: "1759906760638-eeffcb471e53", desc: "Deep festive tones with intricate handwork-style detailing.", fabric: "Sample fabric: velvet and net, heavily embellished look" },
+      { name: "Chandni Ivory Lehnga", price: 27900, img: "1601432093209-8af1fd74b054", desc: "Soft ivory celebration lehnga with delicate shimmer.", fabric: "Sample fabric: chiffon and organza, sequin detailing" },
+      { name: "Mehrbano Maroon Lehnga", price: 26400, img: "1767955694884-d4bf352c23c2", desc: "Rich maroon lehnga concept for walima and festive evenings.", fabric: "Sample fabric: raw silk, zari-style border" },
+      { name: "Sunehri Blush Lehnga", price: 22900, img: "1794893552686-6dcb717f20df", desc: "Blush and gold lehnga with a light, graceful flare.", fabric: "Sample fabric: net and satin lining, pearl-style accents" }
+    ]},
+    { name: "Saree", tag: "Six yards of drape, drama and quiet luxury.", items: [
+      { name: "Zarnab Gold Saree", price: 18900, img: "1727430228383-aa1fb59db8bf", desc: "Gold-bordered saree concept with an elegant fall.", fabric: "Sample fabric: chiffon, woven gold border" },
+      { name: "Anaya Emerald Saree", price: 17400, img: "1679006831648-7c9ea12e5807", desc: "Emerald drape with a refined festive sheen.", fabric: "Sample fabric: silk-blend chiffon, embellished blouse concept" },
+      { name: "Roshni Rose Saree", price: 15900, img: "1597983073493-88cd35cf93b0", desc: "Rose-toned saree for evening gatherings and dinners.", fabric: "Sample fabric: georgette, sequin border" },
+      { name: "Dilara Festive Saree", price: 19900, img: "1769275061202-cf3ef67d7279", desc: "Colourful festive saree concept with a joyful drape.", fabric: "Sample fabric: chiffon, gold embroidery concept" },
+      { name: "Mahnoor Crimson Saree", price: 21500, img: "1610030469983-98e550d6193c", desc: "Crimson saree concept with a luminous festive finish.", fabric: "Sample fabric: organza and chiffon, pearl-style detailing" }
+    ]},
+    { name: "Maxi", tag: "Floor-length ease for evenings that deserve a little theatre.", items: [
+      { name: "Aurelia Flowing Maxi", price: 12400, img: "1515372039744-b8f02a3ae446", desc: "Flowing floor-length maxi with a soft, romantic drape.", fabric: "Sample fabric: chiffon, lined bodice" },
+      { name: "Serena Teal Maxi", price: 14900, img: "1609357605129-26f69add5d6e", desc: "Evening maxi concept with a graceful silhouette.", fabric: "Sample fabric: satin-blend, floor length" },
+      { name: "Layla Chiffon Maxi", price: 11800, img: "1572804013309-59a88b7e92f1", desc: "Light chiffon maxi made for movement and photos.", fabric: "Sample fabric: chiffon, flared skirt" },
+      { name: "Noor Floral Maxi", price: 13200, img: "1496747611176-843222e1e57c", desc: "Floral maxi with a clean, calm and premium feel.", fabric: "Sample fabric: crepe chiffon, elegant neckline" },
+      { name: "Zoya Blush Maxi", price: 10900, img: "1581044777550-4cfa60707c03", desc: "Fresh blush maxi concept with an easy fit.", fabric: "Sample fabric: georgette, breathable lining" }
+    ]},
+    { name: "Party Wear", tag: "Statement pieces for nights that run long.", items: [
+      { name: "Scarlet Muse Dress", price: 16900, img: "1595777457583-95e059d581b8", desc: "Bold party dress concept with a confident silhouette.", fabric: "Sample fabric: satin-blend, structured fit" },
+      { name: "Amethyst Glow Dress", price: 18400, img: "1760893107461-baee57948240", desc: "Amethyst sparkle with a polished evening finish.", fabric: "Sample fabric: sequin-look net, lined" },
+      { name: "Velvet Noir Dress", price: 17900, img: "1623580674393-edf6eb7090f8", desc: "Black party-wear concept with luxe texture.", fabric: "Sample fabric: velvet-look, tailored waist" },
+      { name: "Champagne Sequin Dress", price: 15800, img: "1765870973443-705ef47bfec5", desc: "Champagne shimmer for dinners and celebrations.", fabric: "Sample fabric: shimmer chiffon, draped bodice" },
+      { name: "Midnight Sequin Dress", price: 19400, img: "1765229277457-dd2f9f259f17", desc: "Midnight party look with star-like sparkle.", fabric: "Sample fabric: net and satin, embellished concept" }
+    ]}
+  ];
+  var selectedSize = "M";
+  var toastTimer = null;
+  window.showToast = function (message) {
+    var box = document.getElementById("toastBox");
+    box.textContent = message;
+    box.classList.add("show");
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () { box.classList.remove("show"); }, 4200);
+  };
+  window.demoWA = function (item) {
+    window.showToast("Demo only: " + item + " would open WhatsApp to the real brand number in the live store.");
+  };
+  window.closeModal = function () {
+    document.getElementById("quickModal").classList.remove("open");
+    document.body.style.overflow = "";
+  };
+  function openQuickView(collectionIndex, itemIndex) {
+    var collection = COLLECTIONS[collectionIndex];
+    var item = collection.items[itemIndex];
+    selectedSize = "M";
+    var image = document.getElementById("modalImg");
+    image.src = imgUrl(item.img);
+    image.alt = item.name + " sample design";
+    image.onerror = function () { image.onerror = null; image.src = FALLBACK; };
+    document.getElementById("modalCat").textContent = collection.name + " - Sample design";
+    document.getElementById("modalName").textContent = item.name;
+    document.getElementById("modalDesc").textContent = item.desc;
+    document.getElementById("modalPrice").textContent = price(item.price);
+    document.getElementById("modalFabric").textContent = item.fabric + ". Colours, stitching and availability to be confirmed by the brand.";
+    var sizesBox = document.getElementById("modalSizes");
+    sizesBox.innerHTML = "";
+    ["S", "M", "L", "XL"].forEach(function (size) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.textContent = size;
+      if (size === "M") { button.classList.add("sel"); }
+      button.addEventListener("click", function () {
+        selectedSize = size;
+        var all = sizesBox.querySelectorAll("button");
+        all.forEach(function (other) { other.classList.remove("sel"); });
+        button.classList.add("sel");
+      });
+      sizesBox.appendChild(button);
+    });
+    document.getElementById("modalWA").onclick = function () {
+      window.demoWA(item.name + " - Size " + selectedSize);
+    };
+    document.getElementById("quickModal").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function makeCard(collection, collectionIndex, item, itemIndex) {
+    var card = document.createElement("article");
+    card.className = "card tilt";
+    card.setAttribute("data-search", (item.name + " " + collection.name + " " + item.desc).toLowerCase());
+    var html = "";
+    html += '<div class="glare"></div>';
+    html += '<div class="ph"><span class="badge">' + collection.name + ' - Sample</span>';
+    html += '<img loading="lazy" src="' + imgUrl(item.img) + '" alt="' + item.name + ' sample design"></div>';
+    html += '<div class="body"><h3>' + item.name + '</h3>';
+    html += '<p class="desc">' + item.desc + '</p>';
+    html += '<div class="price"><b>' + price(item.price) + '</b><span>Sample / demo price</span></div>';
+    html += '<div class="sizes" aria-label="Available sample sizes"><span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span></div>';
+    html += '<div class="cardbtns"><button type="button" class="btn3d dark quick-btn">Quick View</button>';
+    html += '<button type="button" class="btn3d green wa-btn">WhatsApp Order (Demo)</button></div></div>';
+    card.innerHTML = html;
+    var image = card.querySelector("img");
+    image.addEventListener("error", function () { image.src = FALLBACK; }, { once: true });
+    card.querySelector(".quick-btn").addEventListener("click", function () { openQuickView(collectionIndex, itemIndex); });
+    card.querySelector(".wa-btn").addEventListener("click", function () { window.demoWA(item.name); });
+    return card;
+  }
+  function bindTilt() {
+    document.querySelectorAll(".tilt").forEach(function (card) {
+      card.addEventListener("pointermove", function (event) {
+        var rect = card.getBoundingClientRect();
+        var x = (event.clientX - rect.left) / rect.width;
+        var y = (event.clientY - rect.top) / rect.height;
+        var rotateY = (x - 0.5) * 16;
+        var rotateX = (0.5 - y) * 14;
+        card.style.transform = "rotateY(" + rotateY + "deg) rotateX(" + rotateX + "deg) translateY(-6px) scale(1.02)";
+        card.style.setProperty("--mx", (x * 100) + "%");
+        card.style.setProperty("--my", (y * 100) + "%");
+      });
+      card.addEventListener("pointerleave", function () { card.style.transform = ""; });
+      card.addEventListener("pointerup", function () {
+        setTimeout(function () { card.style.transform = ""; }, 350);
+      });
+    });
+  }
+  function renderCollections() {
+    var host = document.getElementById("collections");
+    host.innerHTML = "";
+    COLLECTIONS.forEach(function (collection, collectionIndex) {
+      var section = document.createElement("section");
+      section.className = "collection";
+      section.id = collection.name.toLowerCase().replace(" ", "-");
+      section.setAttribute("data-cat", collection.name);
+      var head = document.createElement("div");
+      head.className = "collhead";
+      head.innerHTML = '<div><div class="eyebrow">Collection</div><h2>' + collection.name + '</h2><p>' + collection.tag + '</p></div><div class="count">5 sample designs</div>';
+      section.appendChild(head);
+      var grid = document.createElement("div");
+      grid.className = "grid";
+      collection.items.forEach(function (item, itemIndex) {
+        grid.appendChild(makeCard(collection, collectionIndex, item, itemIndex));
+      });
+      section.appendChild(grid);
+      host.appendChild(section);
+    });
+    bindTilt();
+  }
+  function applySearch() {
+    var query = document.getElementById("searchInput").value.trim().toLowerCase();
+    var visible = 0;
+    document.querySelectorAll(".card").forEach(function (card) {
+      var show = !query || card.getAttribute("data-search").indexOf(query) !== -1;
+      card.style.display = show ? "" : "none";
+      var section = card.closest(".collection");
+      if (show && section && section.style.display !== "none") { visible += 1; }
+    });
+    document.getElementById("noresult").style.display = visible ? "none" : "block";
+  }
+  renderCollections();
+  document.querySelectorAll(".tab").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      document.querySelectorAll(".tab").forEach(function (other) { other.classList.remove("active"); });
+      tab.classList.add("active");
+      var filter = tab.getAttribute("data-filter");
+      document.querySelectorAll(".collection").forEach(function (section) {
+        section.style.display = (filter === "all" || section.getAttribute("data-cat") === filter) ? "" : "none";
+      });
+      applySearch();
+    });
+  });
+  document.getElementById("searchInput").addEventListener("input", applySearch);
+  var modal = document.getElementById("quickModal");
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) { window.closeModal(); }
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") { window.closeModal(); }
+  });
+  var revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); }
+      });
+    }, { threshold: 0.12 });
+    revealItems.forEach(function (item) { observer.observe(item); });
+  }
+  setTimeout(function () {
+    revealItems.forEach(function (item) { item.classList.add("in"); });
+  }, 1600);
+})();
 </script></body></html>
