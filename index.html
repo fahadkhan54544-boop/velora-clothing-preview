@@ -400,3 +400,9 @@ html body .hero .herocontrolswrap,html body .hero .hero-controls-wrap,html body 
 html body .hero .herocontent a[href^="#"]{width:min(100%,340px)!important;max-width:340px!important}
 }
 </style>
+<style>
+/* Hero slide dots: slim gold pills, not squares */
+html body .hero div[class*="dots"]{display:flex!important;gap:8px!important;align-items:center!important;width:auto!important;height:auto!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+html body .hero div[class*="dots"]>*,html body .hero .herodot,html body .hero .hero-dot{flex:0 0 28px!important;width:28px!important;height:4px!important;min-height:4px!important;max-height:4px!important;padding:0!important;border:0!important;border-radius:999px!important;background:rgba(233,188,69,.35)!important;box-shadow:none!important}
+html body .hero div[class*="dots"]>*.on,html body .hero div[class*="dots"]>*.active,html body .hero div[class*="dots"]>*[aria-current="true"]{background:#e9bc45!important}
+</style>
