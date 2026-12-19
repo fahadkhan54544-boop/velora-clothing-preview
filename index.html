@@ -406,3 +406,12 @@ html body .hero div[class*="dots"]{display:flex!important;gap:8px!important;alig
 html body .hero div[class*="dots"]>*,html body .hero .herodot,html body .hero .hero-dot{flex:0 0 28px!important;width:28px!important;height:4px!important;min-height:4px!important;max-height:4px!important;padding:0!important;border:0!important;border-radius:999px!important;background:rgba(233,188,69,.35)!important;box-shadow:none!important}
 html body .hero div[class*="dots"]>*.on,html body .hero div[class*="dots"]>*.active,html body .hero div[class*="dots"]>*[aria-current="true"]{background:#e9bc45!important}
 </style>
+<style>
+/* Collection shortcuts: labelled pills on phone, never blank squares */
+@media(max-width:760px){
+html body [aria-label="Collection shortcuts"]{display:flex!important;flex-wrap:wrap!important;gap:8px!important;max-width:100%!important}
+html body [aria-label="Collection shortcuts"] a{flex:1 1 42%!important;aspect-ratio:auto!important;width:auto!important;height:auto!important;min-height:46px!important;background:linear-gradient(180deg,#171208,#070503)!important;background-image:none!important;color:#e9bc45!important;border-radius:999px!important;font-size:11px!important;padding:11px 14px!important}
+html body [aria-label="Collection shortcuts"] a *{color:inherit!important;opacity:1!important;position:static!important;transform:none!important}
+html body [aria-label="Collection shortcuts"] a img{display:none!important}
+}
+</style>
