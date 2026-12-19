@@ -377,3 +377,16 @@ body .hero-controls{left:20px!important;right:20px!important;bottom:122px!import
 }
 </style>
 </body></html>
+<style>
+/* Final overlap correction: collection label flows below the CTA, dots clear the mobile bar, logo row cannot collide */
+html body .hero .herocontent .hero-controls{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;margin:18px 0 0!important;padding:0!important;display:flex!important;align-items:center!important;gap:14px!important;flex-wrap:wrap!important;justify-content:flex-end!important;max-width:100%!important}
+html body .hero .herocontrolswrap{position:absolute!important;right:36px!important;left:auto!important;top:auto!important;bottom:30px!important;transform:none!important;z-index:6!important}
+html body .nav a.logo{font-size:20px!important;line-height:1.35!important;padding:6px 0!important;height:auto!important;overflow:visible!important}
+html body .nav{row-gap:12px!important}
+@media(max-width:760px){
+html body .nav{padding-top:18px!important}
+html body .hero .herocontent .hero-controls{justify-content:flex-start!important}
+html body .hero .herocontrolswrap{right:20px!important;bottom:122px!important}
+html body .hero .herocontent .herocta,html body .hero .herocontent a[href="#shop"]{width:min(100%,340px)!important;max-width:340px!important}
+}
+</style>
