@@ -354,4 +354,26 @@ form .btn3d{width:100%;justify-content:center}
 }
 @media(max-width:380px){.logo{font-size:18px;letter-spacing:.18em}.wish-nav,.nav>.btn3d{font-size:10px;letter-spacing:.1em;padding:8px 12px}}
 </style>
+
+<style>
+/* Overlap correction: outrank earlier absolute/!important hero and header rules */
+body .nav{height:auto!important;min-height:0!important}
+body .nav .logo{position:static!important;transform:none!important;left:auto!important;right:auto!important;top:auto!important;margin:0!important}
+body .herocontent{position:absolute!important;left:auto!important;right:clamp(24px,5vw,72px)!important;top:auto!important;bottom:clamp(96px,13vh,124px)!important;transform:none!important;width:min(640px,calc(100vw - 96px))!important;max-width:calc(100vw - 96px)!important;text-align:right!important}
+body .hero-brand{letter-spacing:.24em!important;font-size:10.5px!important;line-height:1.8!important;white-space:normal!important;text-align:inherit!important}
+body .herocontent h1{text-align:inherit!important}
+body .hero .herocta{justify-content:flex-end!important}
+body .herocontent .herocta a.btn3d,body .herocontent .herocta a:first-child{border-radius:999px!important;background:linear-gradient(180deg,#171208,#070503)!important;color:#e9bc45!important;border:1px solid rgba(233,188,69,.92)!important;box-shadow:inset 0 0 0 3px #070503,inset 0 0 0 4px rgba(233,188,69,.34),0 8px 22px rgba(0,0,0,.22)!important;width:auto!important;min-width:min(320px,100%)!important;min-height:48px!important;padding:11px 28px!important}
+body .hero-controls{position:absolute!important;left:clamp(20px,4vw,48px)!important;right:auto!important;top:auto!important;bottom:28px!important;transform:none!important;justify-content:flex-start!important}
+body .category-jump a,body [aria-label="Collection shortcuts"] a,body [aria-label="Shop by collection"] a{border-radius:999px!important;background:linear-gradient(180deg,#171208,#070503)!important;color:#e9bc45!important;border:1px solid rgba(233,188,69,.92)!important;box-shadow:inset 0 0 0 3px #070503,inset 0 0 0 4px rgba(233,188,69,.34)!important;font-family:'Playfair Display',Georgia,serif!important;text-transform:uppercase;letter-spacing:.16em;min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;text-align:center;line-height:1.35}
+body .badge,body .sl-badge{border-radius:999px!important;max-width:calc(100% - 64px);white-space:normal;line-height:1.35}
+@media(max-width:1024px){body .herocontent{right:32px!important;width:min(620px,calc(100vw - 64px))!important;max-width:calc(100vw - 64px)!important;bottom:104px!important}}
+@media(max-width:760px){
+body .nav .logo{flex:1 1 100%!important;text-align:center!important}
+body .herocontent{left:20px!important;right:20px!important;width:auto!important;max-width:none!important;bottom:196px!important;text-align:left!important}
+body .hero .herocta{justify-content:flex-start!important}
+body .herocontent .herocta a.btn3d,body .herocontent .herocta a:first-child{width:min(100%,340px)!important;min-width:0!important}
+body .hero-controls{left:20px!important;right:20px!important;bottom:122px!important;justify-content:space-between!important}
+}
+</style>
 </body></html>
