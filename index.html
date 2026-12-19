@@ -390,3 +390,13 @@ html body .hero .herocontrolswrap{right:20px!important;bottom:122px!important}
 html body .hero .herocontent .herocta,html body .hero .herocontent a[href="#shop"]{width:min(100%,340px)!important;max-width:340px!important}
 }
 </style>
+<style>
+/* Header pills on one clean row; hero dots clear the mobile bar */
+html body .nav{align-items:center!important}
+html body .nav .wish-nav,html body .nav>.btn3d{margin-top:0!important;margin-bottom:0!important;align-self:center!important;transform:none!important;position:static!important;top:auto!important}
+html body .nav a.logo{margin-bottom:6px!important}
+@media(max-width:760px){
+html body .hero .herocontrolswrap,html body .hero .hero-controls-wrap,html body .hero div[class*="dots"],html body .hero .herodots,html body .hero .hero-dots{position:absolute!important;right:20px!important;left:auto!important;top:auto!important;bottom:122px!important;transform:none!important;z-index:6!important}
+html body .hero .herocontent a[href^="#"]{width:min(100%,340px)!important;max-width:340px!important}
+}
+</style>
