@@ -94,3 +94,5 @@ footer p{color:var(--muted);font-size:.9rem;max-width:560px;margin:6px auto;posi
 .badge{max-width:calc(100% - 58px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 footer{padding-bottom:96px}
 @media(max-width:560px){.announce{font-size:.64rem;letter-spacing:.08em}.hanger-a{left:-20px;top:30%;width:56px;opacity:.3}.hanger-b{right:-18px;top:28%;width:50px;opacity:.3}.dress-a{opacity:.3}.dress-b{opacity:.3}.badge{font-size:.54rem;padding:3px 7px}}
+.colcard .btn{padding:7px 13px;font-size:.78rem;white-space:nowrap}
+.toast{border-radius:22px;width:max-content}
